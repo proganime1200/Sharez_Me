@@ -1,0 +1,35 @@
+# Data Deletion Instructions - StreamMe
+
+StreamMe ("livestream") is a client-side Android live streaming application designed with user privacy and local data security in mind. 
+
+## Data Storage
+StreamMe does not operate a centralized backend server that permanently stores your personal data or streaming credentials. All sensitive data—including OAuth tokens (Google/YouTube and Facebook), custom RTMP URLs, and Twitch stream keys—is stored **locally on your device** using Android's hardware-backed `EncryptedSharedPreferences`. Stream history logs, stream snapshots, and local `.mp4` recordings are stored in your device's app-private storage directory.
+
+---
+
+## How to Delete Your Data
+
+You can delete and remove all your data associated with StreamMe at any time using the following methods:
+
+### 1. Uninstall the App or Clear App Data (Local Data Deletion)
+Because all application preferences, authentication tokens, stream history records, and local recordings are saved locally on your mobile device:
+* **To delete everything instantly:** Simply **uninstall StreamMe** from your Android device, or go to **Android Settings > Apps > StreamMe > Clear Data / Clear Storage**. 
+* Once uninstalled or cleared, all local authentication tokens, cache files, recorded videos (`.mp4`), and snapshots are permanently erased from your device.
+
+### 2. Revoke Facebook (Meta) Account Access
+If you logged into StreamMe using Facebook Login and wish to revoke access and delete associated permissions:
+1. Go to your **Facebook Account Settings**.
+2. Navigate to **Settings & Privacy > Settings > Apps and Websites**.
+3. Locate **StreamMe** in the list of active or expired apps.
+4. Click **Remove** to revoke all data access and disconnect your Facebook account from the app.
+
+### 3. Revoke Google / YouTube Account Access
+If you signed in with your Google Account to stream to YouTube:
+1. Go to your **Google Account Security settings** ([myaccount.google.com/connections](https://myaccount.google.com/connections)).
+2. Find **StreamMe** in the list of third-party apps connected to your account.
+3. Click **Access Details** or **Remove Access** to completely revoke StreamMe's permission to your Google/YouTube account.
+
+---
+
+## Contact Us
+If you have any questions regarding data privacy, user consent, or data deletion requests, you can reach out via our GitHub repository or open an issue.
